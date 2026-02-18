@@ -1,0 +1,9 @@
+Problem Statement (project overview)
+
+This page must contain your problem statement (the overview of what your system will do for users), the End User Profile, the Value Proposition, and the Product Core. Those final three items are taken from Bill Aulet’s [Disciplined Entrepreneurship Links to an external site.](https://www.d-eship.com/books/).
+
+While the initial project ideas were very short descriptions of rough ideas, the project problem statement is more in-depth, fleshing out the major details and trying to capture the actual scope of the project without attempting to write a full-blown every-detail requirements document. The project problem statement should be perhaps 1-2 pages if it was printed. If your system is a game, your problem statement should contain a relatively detailed description of the gameplay, including rules. You can, if you want, put game rules in a separate wiki page, and link to it from here.
+
+The End User Profile describes what your primary end user “looks like”. What are their capabilities? What are there deficiencies? Why? You need to keep focused on your end user so that you build a product that actually meets their need.
+
+The Quantified Value Proposition briefly describes the value your product will create for the customer. The Product Core describes the single thing that your product will do better than any others. This will help your project effort to focus on what really matters. It can be worthwhile to add a description of the Minimum Viable Product as well, which is the minimal product that is actually useful to customers (this is V1.0 of your product).
