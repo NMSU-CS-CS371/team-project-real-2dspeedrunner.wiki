@@ -1,1 +1,2 @@
-end user profile here
+
+Our primary end user is those who enjoy and participate in the hobby of speedrunning. They are most likely familiar with most basic game mechanics, but are focused on optimizing each of those moves and pieces in order to get a faster time. They are well-known for looking for holes and "breaking" games in ways that may allow them to finish more quickly. 
