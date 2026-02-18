@@ -9,5 +9,6 @@ Victor Hannan
 
 We are hoping to design a 2D platformer that is geared towards speedrunning and comparing scores and times with friends.
 
-   Problem Statement
-   End User Profile
+Problem Statement
+  
+End User Profile
