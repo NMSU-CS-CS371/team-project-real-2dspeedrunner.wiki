@@ -2,13 +2,13 @@
 
 We are a group of Software Development students at NMSU. 
 
- *Brooklin James *
+ _Brooklin James_
 
- *Emmanuel Medrano *
+ _Emmanuel Medrano_
 
- *Hunter Morgan *
+ _Hunter Morgan_
 
- *Victor Hannan *
+ _Victor Hannan_
 
 We are hoping to design a 2D platformer that is geared towards speedrunning and comparing scores and times with friends.
 
