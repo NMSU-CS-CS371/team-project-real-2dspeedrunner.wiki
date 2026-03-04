@@ -15,4 +15,6 @@ We are hoping to design a 2D platformer that is geared towards speedrunning and 
 [Problem Statement](https://github.com/NMSU-CS-CS371/team-project-real-2dspeedrunner/wiki/Problem-Statement)
 
 [User Stories](https://github.com/NMSU-CS-CS371/team-project-real-2dspeedrunner/wiki/User-Stories)
+
+[Sprints Page](https://github.com/NMSU-CS-CS371/team-project-real-2dspeedrunner/wiki/Sprints-Page)
   
