@@ -1,1 +1,2 @@
-Sprints page here
+Sprint #1 2/15-3/4
+Initial goal was to create a character that moves with user input. This goal was met, sooner than expected with Godot's basic character movement code. This sprint was headed by Brooklin James who began this code and completed the first sprint goal. 
