@@ -10,4 +10,4 @@ This goal was met sooner than expected with Godot's basic character movement cod
 # Sprint #2 
 Date: 3/4-3/25
 ## Goals:
-In this sprint we hope to continue refining the movement of the player and camera, as well as implementing a start screen and a killbox for levels. We also hope to add our own sprites and characters instead of using the ones provided. This sprint will have Victor as the Scrum Master and Emmanuel as the technical lead. 
+In this sprint we hope to continue refining the movement of the player and camera, as well as implementing a start and failure screens and a killbox for levels. We also hope to add our own sprites and characters instead of using the ones provided. This sprint will have Victor as the Scrum Master and Emmanuel as the technical lead. 
