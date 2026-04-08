@@ -18,7 +18,17 @@ We were able to add a killbox that sends you back to the beginning, as well as S
 
 
 # Sprint #3
-Date: 3/25-
+Date: 3/25-4/8
 
 ## Goals:
 In this sprint we hope to finalize character physics (jumping at different heights based on length of button press), add a win condition with a win screen and a failure screen as well as (finally) implementing the timer. Implementing the new character sprite is also planned. Hunter will be acting as technical lead with Brooklin as the Scrum Master.
+
+## Accomplished:
+We were able to complete the level and add a win condition. We also implemented different character sprites and level coloring. 
+
+
+# Sprint #4
+Date: 4/8-
+
+## Goals:
+With Emmanuel as scrum master and Victor as technical lead, we hope to finalize the character movement in order to properly emmulate a "speedrunning" game, such as walljumping and sliding. We also hope to add more obstacles, such as moving platforms, keys or trampolines. This could also be worked with designing new levels, and making the music loop and implementing sound effects.
