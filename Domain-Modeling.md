@@ -1,2 +1,2 @@
 
-![DomainUML](https://github.com/user-attachments/assets/e1f086cc-0e1c-4a12-9863-c5a141bcb070)
+![DomainUML](<img width="563" height="422" alt="UML" src="https://github.com/user-attachments/assets/ba4388d1-cf97-43a4-983f-dac60677dd80" />)
