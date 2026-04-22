@@ -28,7 +28,16 @@ We were able to complete the level and add a win condition. We also implemented 
 
 
 # Sprint #4
-Date: 4/8-
+Date: 4/8-22
 
 ## Goals:
 With Emmanuel as scrum master and Victor as technical lead, we hope to finalize the character movement in order to properly emmulate a "speedrunning" game, such as walljumping and sliding. We also hope to add more obstacles, such as moving platforms, keys or trampolines. This could also be worked with designing new levels, and making the music loop and implementing sound effects.
+
+## Accomplished:
+We were able to implement wall jumping, sprinting and a game timer. These help fully emmulate the speedurnning game, but still need some work in order to finalize the actions (and stop infinite wall climbing/sprinting).
+
+# Sprint #5
+Date: 4/22
+
+## Goals:
+Due to this being our final sprint, we want to finalize the mechanics and add new levels. This will be done with Hunter as scrum master and Brooklin as the technical lead. Those who implemented dash, wall jumping and the timer will finalize them, with Hunter helping finalize. We hope that each member will work on designing their own level, which will quickly add to the number of complete levels within our game and give each level a unique feel and style.
